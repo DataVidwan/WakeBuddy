@@ -1,0 +1,5 @@
+timestamp,event_type,details
+2026-06-03T11:43:45,status_changed,"{""from"": ""SAFE"", ""to"": ""WARNING"", ""score"": 40.0}"
+2026-06-03T11:43:45,alert_changed,"{""from"": ""none"", ""to"": ""warning""}"
+2026-06-03T11:44:07,status_changed,"{""from"": ""WARNING"", ""to"": ""DROWSY"", ""score"": 65.14}"
+2026-06-03T11:44:07,alert_changed,"{""from"": ""warning"", ""to"": ""critical""}"

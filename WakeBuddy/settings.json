@@ -1,0 +1,56 @@
+{
+  "camera": {
+    "source": 0,
+    "width": 1280,
+    "height": 720,
+    "flip_horizontal": true
+  },
+  "mediapipe": {
+    "min_detection_confidence": 0.55,
+    "min_tracking_confidence": 0.55,
+    "refine_landmarks": true
+  },
+  "thresholds": {
+    "ear_closed": 0.22,
+    "blink_min_duration": 0.08,
+    "blink_max_duration": 0.45,
+    "prolonged_closure_seconds": 1.6,
+    "critical_closure_seconds": 2.2,
+    "low_blink_rate_bpm": 10,
+    "high_blink_rate_bpm": 28,
+    "mouth_open_mar": 0.60,
+    "min_yawn_duration": 1.0,
+    "head_pitch_warning": 18.0,
+    "head_yaw_warning": 24.0,
+    "no_face_warning_seconds": 2.0,
+    "warning_score": 35.0,
+    "critical_score": 65.0
+  },
+  "alerts": {
+    "audio_enabled": true,
+    "warning_audio": false,
+    "critical_volume": 0.95,
+    "warning_volume": 0.55
+  },
+  "logging": {
+    "directory": "logs",
+    "preview_save_interval_frames": 15
+  },
+  "dashboard": {
+    "refresh_ms": 1500,
+    "chart_points": 240
+  },
+  "ui": {
+    "panel_width": 390,
+    "show_landmarks": true,
+    "night_mode": false,
+    "safe_color": "#2ecc71",
+    "warning_color": "#f39c12",
+    "danger_color": "#e74c3c",
+    "accent_color": "#00d1ff",
+    "panel_color": "#10151f",
+    "surface_color": "#171f2e",
+    "text_color": "#e8edf5",
+    "muted_text_color": "#9aa7ba"
+  }
+}

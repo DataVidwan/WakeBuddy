@@ -1,0 +1,7 @@
+timestamp,event_type,details
+2026-06-03T12:05:43,status_changed,"{""info"": ""SAFE \u2192 WARNING (score: 40.0)""}"
+2026-06-03T12:05:43,alert_changed,"{""info"": ""none \u2192 warning""}"
+2026-06-03T12:05:55,status_changed,"{""info"": ""WARNING \u2192 DROWSY (score: 78.5)""}"
+2026-06-03T12:05:55,alert_changed,"{""info"": ""warning \u2192 critical""}"
+2026-06-03T12:06:00,status_changed,"{""info"": ""DROWSY \u2192 WARNING (score: 46.0)""}"
+2026-06-03T12:06:00,alert_changed,"{""info"": ""critical \u2192 warning""}"
